@@ -159,14 +159,14 @@ Change each occurrence to point to your GitHub account instead (spacing and capi
 
 ### Project Task 2. Personalize Your Python File
 
-1. Rename `app_yourname.py` to reflect your name or alias.
+1. File has been renamed to `app_Sasta12.py`.
 
 - Find the file the file in the VS Code Explorer window (top icon on the left).
 - Right-click / Rename.
 - Follow conventions: name Python files in lower_snake_case, words joined with underscores, and using `.py` extension.
 
 2. Edit this README.md file to change the run command to call your file instead.
-   Use CTRL+f to search for `app_yourname.py` and replace all occurrences exactly.
+   File references have been updated to `app_Sasta12.py`.
 3. Preview this README.md to make sure it still appears correctly.
    - Find README.md in the VS Code Explorer window (top icon on the left)
    - Right-click / Preview
