@@ -9,7 +9,7 @@
 # WHY: This data file provides the site structure and settings
 
 site_name: "Project Documentation"
-# Change to your GitHub Pages URL.
+#Change to your GitHub Pages URL.
 site_url: https://sasta12.github.io/datafun-02-automation/
 #Change to your GitHub repository URL.
 repo_url: https://github.com/Sasta12/datafun-02-automation
